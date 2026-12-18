@@ -1,0 +1,6 @@
+{
+  "siteTitle": "My Personal Guestbook",
+  "owner": "Your Name",
+  "storageKey": "guestbookPosts.v1",
+  "note": "Copy this file to config.json and edit locally. Never commit the real config.json."
+}

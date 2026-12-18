@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Guestbook</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="logo">GB</span>
+        <div class="brand-text">
+          <strong>My Guestbook</strong>
+          <small>personal space · since 2026</small>
+        </div>
+      </div>
+      <nav class="nav">
+        <button id="menuBtn" class="nav-btn" aria-expanded="false">Menu</button>
+        <button id="homeBtn" class="nav-btn ghost">Home</button>
+        <div id="menuPanel" class="menu-panel" hidden>
+          <a href="#write">Write a message</a>
+          <a href="#messages">Read messages</a>
+          <a href="#about">About this page</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Leave a little note<br />before you go.</h1>
+      <p>Everything you write stays in your own browser. Create, edit and delete your messages freely.</p>
+    </section>
+
+    <section id="write" class="card">
+      <h2>Write a message</h2>
+      <label for="nameInput">Your name</label>
+      <input type="text" id="nameInput" placeholder="e.g. Minji" maxlength="30" />
+      <label for="msgInput">Message</label>
+      <textarea id="msgInput" placeholder="Write something warm, honest or funny..." maxlength="240"></textarea>
+      <div class="row">
+        <span id="counter" class="counter">0 / 240</span>
+        <button id="saveBtn" class="primary">Save post</button>
+      </div>
+    </section>
+
+    <section id="messages" class="card">
+      <div class="list-head">
+        <h2>Messages</h2>
+        <span id="postCount" class="badge">0 posts</span>
+      </div>
+      <div id="postsContainer" class="posts"></div>
+      <p id="emptyState" class="empty">No messages yet — be the first one to write.</p>
+    </section>
+
+    <section id="about" class="card about">
+      <h2>About this page</h2>
+      <p>A small static site built with HTML, CSS and vanilla JavaScript. Posts are stored in the browser's localStorage, so no server or database is needed.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">Built for the web publishing assignment · HTML · CSS · JavaScript</footer>
+
+  <!-- Edit modal -->
+  <div id="editOverlay" class="overlay" hidden>
+    <div class="modal">
+      <h3>Edit message</h3>
+      <textarea id="editInput" maxlength="240"></textarea>
+      <div class="modal-actions">
+        <button id="editCancel" class="ghost">Cancel</button>
+        <button id="editSave" class="primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delete confirm modal -->
+  <div id="confirmOverlay" class="overlay" hidden>
+    <div class="modal small">
+      <h3>Delete this post?</h3>
+      <p class="modal-text">This action cannot be undone.</p>
+      <div class="modal-actions">
+        <button id="confirmCancel" class="ghost">Cancel</button>
+        <button id="confirmDelete" class="danger">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
