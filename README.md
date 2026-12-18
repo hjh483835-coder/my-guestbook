@@ -4,8 +4,8 @@ A small static guestbook built with plain HTML, CSS and JavaScript. Visitors can
 message, edit it, and delete it again. Everything is stored in the browser, so the site can
 be hosted on GitHub Pages without a server or a database.
 
-- Repository: `https://github.com/<your-username>/my-guestbook`
-- Live site: `https://<your-username>.github.io/my-guestbook/`
+- Repository: `https://github.com/hjh483835-coder/my-guestbook`
+- Live site: `https://hjh483835-coder.github.io/my-guestbook/`
 
 ## Features
 
@@ -71,7 +71,7 @@ git init
 git add .
 git commit -m "Personal guestbook"
 git branch -M main
-git remote add origin https://github.com/<your-username>/my-guestbook.git
+git remote add origin https://github.com/hjh483835-coder/my-guestbook.git
 git push -u origin main
 ```
 
@@ -97,3 +97,5 @@ and save. The site appears at `https://<your-username>.github.io/my-guestbook/` 
 The real `config.json` and any API keys live only on the local machine. The repository ships
 `config.example.json` as a template, and `.gitignore` blocks the real file from ever being
 committed.
+
+> （注：部分内容由豆包 AI 生成）
