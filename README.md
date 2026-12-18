@@ -76,7 +76,7 @@ git push -u origin main
 ```
 
 Then open **Settings → Pages**, choose `Deploy from a branch`, branch `main`, folder `/ (root)`,
-and save. The site appears at `https://<your-username>.github.io/my-guestbook/` after a minute.
+and save. The site appears at `https://hjh483835-coder.github.io/my-guestbook/` after a minute.
 
 ## Screenshots
 
